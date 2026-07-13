@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Video download artifacts
+transcripts/
+_output/
+*.mp4
+*.wav
+*.mkv
+*.webm
+
+# Progress files
+*progress.json
+
+# Browser profiles
+_edge_prof/
+_edge_profile/
